@@ -1,0 +1,47 @@
+# MyST project configuration
+# Docs: https://mystmd.org/guide/configuration
+version: 1
+project:
+  title: "AI Innovations in Higher Education"
+  subtitle: "A Research-Backed Guide for Educators"
+  authors:
+    - name: Dr. Ernesto Lee
+  description: >
+    A comprehensive, research-backed guide exploring how artificial intelligence is reshaping
+    teaching, learning, assessment, and institutional operations in higher education. Drawing
+    on the latest empirical studies through 2024, this book equips faculty, administrators,
+    and policymakers with the knowledge and frameworks to navigate the AI transformation
+    of the modern university.
+  keywords:
+    - artificial intelligence
+    - higher education
+    - personalized learning
+    - generative AI
+    - academic integrity
+    - educational technology
+    - faculty development
+    - AI ethics
+  license: CC-BY-4.0
+  open_access: true
+  github: https://github.com/liquid-books/ai-innovations-higher-education
+  numbering:
+    heading_1: true
+    heading_2: true
+    heading_3: true
+    figure: true
+    table: true
+    equation: true
+  exports:
+    - format: pdf
+  toc:
+    - file: index.md
+    - title: "Chapter 1: The AI Revolution in Higher Education"
+      file: chapters/ch01-ai-revolution.md
+
+site:
+  title: "AI Innovations in Higher Education"
+  options:
+    logo_text: "AI Innovations in Higher Education"
+    logo_url: "/ai-innovations-higher-education/"
+  parts:
+    primary_sidebar_footer: primary-sidebar-footer.md
